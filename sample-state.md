@@ -1,4 +1,4 @@
-# Sample State
+## Sample State
 
       {
         entities: {
@@ -10,7 +10,7 @@
             address: '6432 Folsom, San Francisco, CA',
             phone: '(415) 456-6789',
             type: ['Food Truck', 'Tacos'],
-            location: {lat:134.0, lon:-123.23},
+            coord: {lat:134.0, lon:-123.23},
             img: "???"
           },
           2: {
@@ -20,7 +20,7 @@
             address: '6456 Folsom, San Francisco, CA',
             phone: '(415) 336-6789',
             type: ['Drinks', 'Stuff'],
-            location: {lat:134.0, lon:-123.23},
+            coord: {lat:134.0, lon:-123.23},
             img: "???",
             moreInfo: {
               Reservations: false,
@@ -41,7 +41,7 @@
             address: '777 Park, Alameda, CA',
             phone: '(510) 533-5957',
             type: ['Boba', 'Taiwanese Drinks'],
-            location: {lat:133.0, lon:-123.23},
+            coord: {lat:133.0, lon:-123.23},
             img: "???"
           }
         },
