@@ -26,3 +26,5 @@
 |author_id|integer|not null|
 |biz_id|integer|not null|
 |body|text|not null|
+- `author_id` references users
+- `biz_id` references businesses
