@@ -14,7 +14,8 @@
 ## reviews
 - `GET api/businesses/:bizId/reviews` - Returns all reviews for the business
 - `POST api/businesses/:bizId/reviews` - Create a review
-- `GET api/reviews/:id` - Return a review 
+- `GET api/reviews/:id` - Return a review
+- `GET api/reviews` - Returns all reviews
 - `PATCH api/reviews/:id` - Update a review
 - `DELETE api/reviews/:id` - Delete a review
 
