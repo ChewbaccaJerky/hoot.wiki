@@ -18,14 +18,22 @@
 - Components: MapContainer + Map
   - State: `businesses`
 
+## ImageCarousel
+- `ImageCarouselContainer` + `ImageCarousel`
+  - Route: `/#/biz/:id`
+  - State: `businesses[:id]`
+  - Component: `ImageCarouselItem`
+    - State: `businesses[:id]`
 ***
-## Businesses
+
+## NewBusinesses
 - `NewBusinessIndexContainer` + `NewBusinessIndex`
   - Route: `/#/`
   - State: `businesses`, `users`
   - Components: `NewBusinessItem`
     - State: `businesses[:id]`, `users`
 
+## Businesses
 - `BusinessShowContainer` + `BusinessShow`
   - Route: `/#/biz/:id`
   - State: `businesses[:id]`, `users`, `reviews`
