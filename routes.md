@@ -21,10 +21,10 @@
 ***
 
 # Frontend Routes
-- `/`
+- `/` - Home Page
 - `/login`
 - `/signup`
-- `/biz/:id`
-- `/biz/:bizId/review/new`
-- `/reviews/:id/edit`
-- `/search`
+- `/biz/:id` - Business Show Page
+- `/biz/:bizId/review/new` - Create new review
+- `/reviews/:id/edit` - Edit existing review
+- `/search` - Search Businesses Index with params as a filter
