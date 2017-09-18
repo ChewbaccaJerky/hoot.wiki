@@ -34,5 +34,7 @@
 |author_id|integer|not null, foreign key|
 |biz_id|integer|not null, foreign key|
 |body|text|not null|
+|rating|integer|not null, inclusion: 1..5|
+
 - `author_id` references `users`
 - `biz_id` references `businesses`
