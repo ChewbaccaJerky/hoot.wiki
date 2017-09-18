@@ -1,5 +1,3 @@
-## Sample State
-
       {
         entities: {
         businesses: {
@@ -48,13 +46,19 @@
         reviews: {
           1: {
             id: 1,
-            author_id: 3,
+            author: {
+              id: 4,
+              username: "John"
+            },
             biz_id: 56,
             body: "The food was absolutely amazing!"
           },
           2: {
             id: 2,
-            author_id: 1,
+            author: {
+              id: 7,
+              username: "dianeMariel"
+            },
             biz_id: 2,
             body: "Not sure if I'll ever go back."
           }
