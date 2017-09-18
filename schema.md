@@ -6,8 +6,8 @@
 |password_digest|string|not null|
 |session_token|string|not null, indexed|
 |email|string|not null, unique|
-|first-name|string|not null|
-|last-name|string|not null|
+|first_name|string|not null|
+|last_name|string|not null|
 
 # `businesses`
 | column name | data type | details |
