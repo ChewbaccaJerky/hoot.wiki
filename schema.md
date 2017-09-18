@@ -17,6 +17,7 @@
 |address|string|not null|
 |city|string|not null|
 |hours|string[][]|not null|
+|main_image|string|not null|
 
 # `types`
 | column name| data type | details |
