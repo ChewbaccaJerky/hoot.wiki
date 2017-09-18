@@ -42,7 +42,7 @@
   - Route: `/#/`
   - State: `ui`
   - Components: `BusinessIndexItem`
-    - State: none ( User Ajax Call )
+    - State: none ( Use Ajax Call )
 
 ## Reviews
 - `ReviewIndexContainer` + `ReviewIndex`
@@ -52,11 +52,11 @@
     - State: `users[:id]`, `review[:id]`
 - `ReviewFormContainer` + `ReviewForm`
   - Route: `/#/biz/:bizId/review/new` + `/biz/:bizId/review/:id/edit`
-  - State: reviews[:id]
+  - State: `reviews[:id]`
 
 ## Sessions
 - `SessionFormContainer` + `SessionForm`
-  - Route: /#/login and /#/signup
-  - State: errors.login
+  - Route: `/#/login` and `/#/signup`
+  - State: `errors.login`
 
 ***
