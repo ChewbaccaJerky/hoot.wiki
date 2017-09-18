@@ -1,0 +1,30 @@
+# API Endpoints
+
+## users
+- `POST api/users` - Creates a new user/ Sign Up
+
+## session
+- `POST api/session` - Create a new session/ Log In
+- `DELETE api/session` - Destroy a session/ Log out
+
+## businesses
+- `GET api/businesses` - Returns all businesses filtered by `data: {params}`
+- `GET api/businesses/:id` - Returns a business
+
+## reviews
+- `GET api/businesses/:bizId/reviews` - Returns all reviews for the business
+- `POST api/businesses/:bizId/reviews` - Create a review
+- `GET api/reviews/:id` - Return a review 
+- `PATCH api/reviews/:id` - Update a review
+- `DELETE api/reviews/:id` - Delete a review
+
+***
+
+# Frontend Routes
+- `/`
+- `/login`
+- `/signup`
+- `/biz/:id`
+- `/biz/:bizId/review/new`
+- `/reviews/:id/edit`
+- `/search`
