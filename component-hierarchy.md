@@ -14,6 +14,11 @@
   - `BusinessSearchBarContainer` + `BusinessSearchBarContainer`
     - State: `businesses`, `users`
 
+## Map
+- Components: MapContainer + Map
+  - State: `businesses`
+
+***
 ## Businesses
 - `NewBusinessIndexContainer` + `NewBusinessIndex`
   - Route: `/#/`
