@@ -16,8 +16,15 @@
 |name|string|not null|
 |address|string|not null|
 |city|string|not null|
-|types|string[]||
 |hours|string[][]|not null|
+
+# `types`
+| column name| data type | details |
+|---|---|---|
+|id|integer|not null, primary key, unique|
+|biz_id|integer| not null, foreign key|
+|name|string|not null|
+- `biz_id` references `businesses`
 
 # `reviews`
 | column name | data type | details |
@@ -26,5 +33,5 @@
 |author_id|integer|not null, foreign key|
 |biz_id|integer|not null, foreign key|
 |body|text|not null|
-- `author_id` references users
-- `biz_id` references businesses
+- `author_id` references `users`
+- `biz_id` references `businesses`
