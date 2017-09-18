@@ -23,8 +23,8 @@
 | column name | data type | details |
 |---|---|---|
 |id|integer|not null, primary key, unique|
-|author_id|integer|not null|
-|biz_id|integer|not null|
+|author_id|integer|not null, foreign key|
+|biz_id|integer|not null, foreign key|
 |body|text|not null|
 - `author_id` references users
 - `biz_id` references businesses
