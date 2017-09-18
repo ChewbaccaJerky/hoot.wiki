@@ -1,9 +1,9 @@
 # Wireframes
 
-# User Form
+# Session Form /#/signup
 ![User Form](https://github.com/ChewbaccaJerky/hoot/blob/master/wiki/UserForm.png)
 
-# Session Form
+# Session Form /#/login
 ![Session Form](https://github.com/ChewbaccaJerky/hoot/blob/master/wiki/sessionForm.png)
 
 # Review Form
