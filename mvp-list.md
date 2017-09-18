@@ -8,7 +8,7 @@ Hoot, a Yelp clone, is an application which helps people find great local busine
 ### 3. Hosting on Heroku
 
 ### 4. Business Page
- * User can view all of the businesses' information
+ * User can view all of the businesses' information. I can consider seeding my data with `Data SF's` collection of business data: `https://data.sfgov.org/resource/vbiu-2p9h.json`
  * Adequate styling
  * Smooth, bug-free navigation
  * Adequate and appropriate seeds to demonstrate the feature
