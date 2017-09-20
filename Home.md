@@ -2,7 +2,8 @@ Welcome to the hoot wiki!
 
 # Hoot Proposal
 
-+ [Hoot Heroku] (This link is not currently working....)
++ [Hoot Heroku]
+<https://hoots.herokuapp.com/>
 + [MVP List](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
