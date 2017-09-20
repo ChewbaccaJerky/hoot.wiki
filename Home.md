@@ -2,7 +2,7 @@ Welcome to the hoot wiki!
 
 # Hoot Proposal
 
-+ [Hoot Heroku]
++ Hoot Heroku
 <https://hoots.herokuapp.com/>
 + [MVP List](mvp-list)
 + [Schema](schema)
