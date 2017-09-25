@@ -11,6 +11,9 @@
 - `GET api/businesses` - Returns all businesses filtered by `data: {params}`
 - `GET api/businesses/:id` - Returns a business
 
+## search
+- `GET api/search/:searchParams` - Search business with searchParams through Google Places API.
+
 ## reviews
 - `GET api/businesses/:bizId/reviews` - Returns all reviews for the business
 - `POST api/businesses/:bizId/reviews` - Create a review
