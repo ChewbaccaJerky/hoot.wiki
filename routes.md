@@ -31,4 +31,4 @@
 - `/biz/:id` - Business Show Page
 - `/biz/:bizId/review/new` - Create new review
 - `/reviews/:id/edit` - Edit existing review
-- `/search` - Search Businesses Index with params as a filter
+- `/search/:searchParams` - Search Businesses Index with params as a filter
