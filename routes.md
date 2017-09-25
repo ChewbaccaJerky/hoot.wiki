@@ -12,7 +12,7 @@
 - `GET api/businesses/:id` - Returns a business
 
 ## search
-- `GET api/search/:searchParams` - Search business with searchParams through Google Places API.
+- `GET api/search/` - Search business with searchParams through Google Places API.
 
 ## reviews
 - `GET api/businesses/:bizId/reviews` - Returns all reviews for the business
